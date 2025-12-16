@@ -1,0 +1,33 @@
+/* color and fonts*/
+body  {
+	background-color: rgb(230, 230, 230);
+	color: rgb(50, 50, 50 / 1.0);
+	font-family:'lora',serif;
+	font-size: 17px;
+	font-weight: lighter;
+
+}
+h1,h2,h3{
+	font-family: 'roboto',sans-serif;
+}
+h1 {
+	color: #575F7D;
+	font-size: 32px;
+	font-weight: 900;
+}
+h2 {
+	color: #7ECE90;
+	font-size: .20px;
+	font-weight: lighter;
+	font-weight: 500;
+}
+a {
+	font-family: 'roboto', sans-serif;
+	text-decoration: none;
+	color:#6B72E1;
+	font-weight: 600;
+	font-size: 16px;
+}
+a:hover{
+	color: black;
+}
